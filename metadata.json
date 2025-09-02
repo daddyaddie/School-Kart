@@ -1,0 +1,5 @@
+{
+  "name": "School Directory",
+  "description": "A web application to manage a directory of schools. It allows users to add new schools through a validated form and view the list of existing schools in a responsive card-based layout.",
+  "requestFramePermissions": []
+}
